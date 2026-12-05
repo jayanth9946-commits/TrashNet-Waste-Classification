@@ -1,2 +1,2 @@
 # TrashNet-Waste-Classification
-AI-powered waste classification system using CNN, TensorFlow, and Flask to identify six types of waste from images.
+TrashNet Waste Classification is a deep learning-based web application that uses Convolutional Neural Networks (CNN) and TensorFlow to automatically classify waste images into six categories: Cardboard, Glass, Metal, Paper, Plastic, and Trash. Built using Python and Flask, the application allows users to upload waste images and receive real-time classification results through a simple and user-friendly web interface. The project aims to support efficient waste segregation and promote better waste management practices.
